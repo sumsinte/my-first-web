@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>나의 첫 웹페이지</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, "Noto Sans KR", sans-serif;
+      background-color: #f3f3f3;
+      color: #222;
+      line-height: 1.7;
+    }
+
+    .container {
+      width: min(900px, calc(100% - 40px));
+      margin: 40px auto;
+      background-color: white;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    }
+
+    h1 {
+      margin-top: 0;
+      font-size: 42px;
+    }
+
+    .subtitle {
+      color: #666;
+      font-size: 18px;
+    }
+
+    .main-image {
+      display: block;
+      width: 100%;
+      margin: 30px 0;
+      border-radius: 16px;
+    }
+
+    .button {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 14px 22px;
+      background-color: #222;
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+    }
+
+    .button:hover {
+      background-color: #555;
+    }
+
+    footer {
+      margin-top: 50px;
+      padding-top: 20px;
+      border-top: 1px solid #ddd;
+      color: #777;
+      font-size: 14px;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        margin: 20px auto;
+        padding: 24px;
+      }
+
+      h1 {
+        font-size: 30px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <main class="container">
+    <h1>나의 첫 웹페이지</h1>
+
+    <p class="subtitle">
+      HTML과 GitHub Pages로 만든 무료 웹사이트입니다.
+    </p>
+
+    <img
+      class="main-image"
+      src="images/main.jpg"
+      alt="웹페이지 대표 이미지"
+    >
+
+    <h2>안녕하세요</h2>
+
+    <p>
+      이 페이지는 별도의 웹호스팅 비용 없이
+      GitHub Pages를 이용해 공개한 웹페이지입니다.
+    </p>
+
+    <h2>소개</h2>
+
+    <p>
+      이곳에는 나의 작품, 수업 결과물, 여행 기록,
+      포트폴리오 등을 넣을 수 있습니다.
+    </p>
+
+    <a
+      class="button"
+      href="https://github.com/"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      GitHub 방문하기
+    </a>
+
+    <footer>
+      © 2026 My First Website
+    </footer>
+  </main>
+</body>
+</html>
